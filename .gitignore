@@ -1,0 +1,10 @@
+# 실제 명세서가 실수로 올라가지 않게 막음
+*.docx
+*.doc
+*.hwp
+*.hwpx
+*.pdf
+*.hlt
+*.hlz
+node_modules/
+.DS_Store

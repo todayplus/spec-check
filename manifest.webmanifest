@@ -1,0 +1,18 @@
+{
+  "id": "/spec-check/",
+  "name": "명세서 점검기",
+  "short_name": "명세서 점검기",
+  "description": "특허명세서의 형식, 청구항, 부호, 도면 번호를 내 컴퓨터 안에서 점검합니다",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6eaef",
+  "theme_color": "#24324a",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
